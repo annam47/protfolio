@@ -1,0 +1,326 @@
+@import url("https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+.rocket {
+  right: 5%;
+  bottom: 5%;
+  position: fixed;
+  transform: rotate(-45deg);
+  animation: rocket 0.4s linear infinite alternate;
+}
+@keyframes rocket {
+  from {
+    transform: translateY(0) rotate(-45deg);
+  }
+  to {
+    transform: translateY(20px) rotate(-45deg);
+  }
+}
+html {
+  scroll-behavior: smooth;
+}
+a {
+  color: white;
+  text-decoration: none;
+}
+a:hover {
+  cursor: pointer;
+}
+a:focus {
+  color: #33c99c;
+}
+::-webkit-scrollbar {
+  width: 6px;
+  background-color: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(red, #65c842, blue);
+}
+button {
+  color: white;
+  border: none;
+  border-radius: 4px;
+  background-color: #65c842;
+  width: 100%;
+  padding: 1rem 1rem;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 50%;
+  margin: auto;
+}
+input:focus {
+  box-shadow: rgba(86, 212, 174, 0.09) 0px 2px 1px,
+    rgba(86, 212, 174, 0.09) 0px 4px 2px, rgba(86, 212, 174, 0.09) 0px 8px 4px,
+    rgba(86, 212, 174, 0.09) 0px 16px 8px,
+    rgba(86, 212, 174, 0.09) 0px 32px 16px;
+}
+textarea:focus {
+  box-shadow: rgba(86, 212, 174, 0.09) 0px 2px 1px,
+    rgba(86, 212, 174, 0.09) 0px 4px 2px, rgba(86, 212, 174, 0.09) 0px 8px 4px,
+    rgba(86, 212, 174, 0.09) 0px 16px 8px,
+    rgba(86, 212, 174, 0.09) 0px 32px 16px;
+}
+form input,
+textarea {
+  border-radius: 10px;
+  border: 1px solid lightgray;
+  background-color: transparent;
+  margin: 0.6rem 0;
+  padding: 1rem;
+  width: 100%;
+}
+.tech-content {
+  color: white;
+}
+.tech-head {
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  display: flex;
+  width: 80%;
+  margin: auto;
+  gap: 0.5rem;
+}
+.t-card {
+  width: 25%;
+  border-radius: 10px;
+  padding: 0.6rem;
+
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background-color: #1d1d1d;
+}
+.tech {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 1rem;
+  margin: 2rem 0;
+  padding: 0 2rem;
+}
+h3 {
+  text-align: center;
+  font-size: 30px;
+  color: #33c9a3;
+}
+h1 {
+  margin-top: 2%;
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 4rem;
+  text-align: center;
+  color: white;
+}
+h4 {
+  color: #33c99c;
+  font-size: 20px;
+  text-align: center;
+}
+p {
+  margin: 2% auto;
+  color: white;
+  font-size: 16px;
+
+  width: 50%;
+  text-align: center;
+}
+.icon-section {
+  color: rgb(51, 201, 156);
+  font-size: 40px;
+  text-align: center;
+}
+.line {
+  width: 7%;
+  height: 2px;
+  background-color: white;
+}
+h5 {
+  color: white;
+  font-size: 1rem;
+}
+.t-content {
+  display: flex;
+  gap: 0.2rem;
+  align-items: center;
+  justify-content: flex-end;
+}
+.humburger {
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.hero-section {
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+body {
+  background-color: black;
+}
+.navbar {
+  align-items: center;
+  padding: 0 0.6rem;
+  display: flex;
+  justify-content: space-between;
+}
+.list {
+  display: flex;
+  gap: 2rem;
+  color: white;
+  list-style: none;
+  font-size: 18px;
+}
+h2 {
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400px;
+  font-style: normal;
+  font-size: 30px;
+  color: #33c99c;
+}
+.hear {
+  display: none;
+  color: white;
+  font-size: 25px;
+}
+p2 {
+  color: white;
+  font-size: 20px;
+}
+.about-me {
+  align-items: center;
+  gap: 2rem;
+  margin: auto;
+  width: 80%;
+  display: flex;
+}
+.a-logo {
+  position: relative;
+  width: 30%;
+}
+.a-text {
+  width: 70%;
+}
+.boat {
+  border-radius: 15% 55% 62% 28% / 64% 33% 67% 36%;
+}
+.blob {
+  border-radius: 15% 55% 62% 28% / 64% 33% 67% 36%;
+
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  position: absolute;
+  width: 102%;
+  height: 102%;
+  z-index: -1;
+  border: 2px solid green;
+  background-color: rgba(86, 212, 174, 0.822);
+  animation: move 5s linear infinite;
+}
+@keyframes move {
+  from {
+    transform: translate(-50%, -50%) rotate(0);
+  }
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+@media (max-width: 1000px) {
+  .a-logo {
+    width: 40%;
+  }
+  .a-text {
+    width: 55%;
+  }
+}
+@media (max-width: 900px) {
+  p2 {
+    font-size: 18px;
+  }
+  .t-card {
+    width: 45%;
+  }
+}
+@media (max-width: 800px) {
+  .about-me {
+    width: 90%;
+  }
+  p2 {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 700px) {
+  .t-card {
+    width: 45%;
+  }
+  .humburger {
+    height: 40vh;
+  }
+  h2 {
+    font-size: 20px;
+  }
+  .hear {
+    display: block;
+  }
+  .list {
+    display: none;
+  }
+  .humburger h3 {
+    font-size: 20px;
+  }
+  .humburger h1 {
+    font-size: 45px;
+  }
+  .humburger h4 {
+    font-size: 16px;
+  }
+  .humburger p {
+    font-size: 13px;
+  }
+  .humburger .icon-section {
+    font-size: 25px;
+  }
+  .t-content {
+    margin: 0px;
+  }
+  h5 {
+    font-size: 0.5rem;
+  }
+
+  .t-content h5 {
+    font-size: 12px;
+  }
+  .about-me {
+    display: flex;
+    flex-direction: column;
+  }
+  .a-text {
+    width: 100%;
+  }
+  .a-logo {
+    width: 65%;
+  }
+}
+@media (max-width: 600px) {
+  .t-card {
+    width: 95%;
+  }
+  .tech-head {
+    width: 100%;
+  }
+  form {
+    width: 50%;
+  }
+}
